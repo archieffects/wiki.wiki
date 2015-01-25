@@ -15,21 +15,21 @@ Tafuri, Manfredo. 1987. *Sphere and the Labyrinth: Avant-Gardes and Architecture
 
 Easterling, Keller. 2014. *Extrastatecraft: The Power of Infrastructure Space*. Brooklyn, NY: Verso.
 
-Koolhaas, Rem. 2014. “My thoughts on the smart city.” *European Commission* November 3.   (https://ec.europa.eu/commission_2010-2014/kroes/en/content/my-thoughts-smart-city-rem-koolhaas).
+Koolhaas, Rem. 2014. [“My thoughts on the smart city.”](https://ec.europa.eu/commission_2010-2014/kroes/en/content/my-thoughts-smart-city-rem-koolhaas) *European Commission* November 3.
 
 
 ### Digital Economies
 
-Ito, Joi. 2015. "Why Bitcoin is and isn't like the Internet." *LinkedIn.* January 18. (https://www.linkedin.com/pulse/why-bitcoin-isnt-like-internet-joichi-ito). [[Synopsis]()]
+Ito, Joi. 2015. ["Why Bitcoin is and isn't like the Internet."](https://www.linkedin.com/pulse/why-bitcoin-isnt-like-internet-joichi-ito) *LinkedIn.* January 18. [[Synopsis]()]
 
 
 ### Internet of Things
 
 Bruner, Jon and Mike Loukides. 2015. *What is the Internet of Things?.* Sebastopol, CA: O'Reilly Media Inc.
 
-Heppelmann, James E. and Michael E. Porter. 2014. "How Smart, Connected Products Are Transforming Competition." *Harvard Business Review.* January. (https://hbr.org/2014/11/how-smart-connected-products-are-transforming-competition).
+Heppelmann, James E. and Michael E. Porter. 2014. ["How Smart, Connected Products Are Transforming Competition."](https://hbr.org/2014/11/how-smart-connected-products-are-transforming-competition) *Harvard Business Review.* January.
 
 
 ### Philosophy
 
-Wark, Mackenzie. 2014. "#Accelerate in Reverse." *Public Seminar Commons.* October 2. (http://www.publicseminar.org/2014/10/accelerate-in-reverse/#.VMAi0i7F9sA).
+Wark, Mackenzie. 2014. ["#Accelerate in Reverse."](http://www.publicseminar.org/2014/10/accelerate-in-reverse/#.VMAi0i7F9sA) *Public Seminar Commons.* October 2.
