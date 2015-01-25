@@ -1,4 +1,4 @@
-### [Bibliography](https://github.com/archieffects/wiki/wiki/Bibliography)
+### [Bibliography and Notes](https://github.com/archieffects/wiki/wiki/Bibliography)
 *  [Architecture History](https://github.com/archieffects/wiki/wiki/Bibliography#architecture-history)
 *  [Darkness](https://github.com/archieffects/wiki/wiki/Bibliography#darkness)
 *  [Digital-Physical Interfaces](https://github.com/archieffects/wiki/wiki/Bibliography#digital-physical-interfaces)
