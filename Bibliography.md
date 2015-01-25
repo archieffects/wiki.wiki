@@ -1,5 +1,7 @@
 ### Architecture History
 
+Lynn, Greg, Ed. 2013. *Archaeology of the Digital.* Montreal: Canadian Center for Architecture and Sternberg Press.
+
 Tafuri, Manfredo. 1980. *Theories and History of Architecture*. Translated by Giorgio Verrecchia. London.
 
 Tafuri, Manfredo. 1976. *Architecture and Utopia: Design and Capitalist Development*. Translated by Barbara Luigia La Penta. Cambridge, MA: MIT Press.
