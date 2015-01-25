@@ -16,7 +16,7 @@ Koolhaas, Rem. 2014. “My thoughts on the smart city.” *European Commission* 
 
 ### Digital Economies
 
-Ito, Joi. 2015. "Why Bitcoin is and isn't like the Internet." *LinkedIn.* January 18. (https://www.linkedin.com/pulse/why-bitcoin-isnt-like-internet-joichi-ito).
+Ito, Joi. 2015. "Why Bitcoin is and isn't like the Internet." *LinkedIn.* January 18. (https://www.linkedin.com/pulse/why-bitcoin-isnt-like-internet-joichi-ito). [[Synopsis]()]
 
 
 ### Internet of Things
