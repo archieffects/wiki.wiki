@@ -22,7 +22,7 @@ Koolhaas, Rem. 2014. [“My thoughts on the smart city.”](https://ec.europa.eu
 
 ### Digital Economies
 
-Ito, Joi. 2015. ["Why Bitcoin is and isn't like the Internet."](https://www.linkedin.com/pulse/why-bitcoin-isnt-like-internet-joichi-ito) *LinkedIn.* January 18. [[Synopsis]()]
+Ito, Joi. 2015. ["Why Bitcoin is and isn't like the Internet."](https://www.linkedin.com/pulse/why-bitcoin-isnt-like-internet-joichi-ito) *LinkedIn.* January 18. [[Synopsis]()] [[Genius()]]
 
 Brynjolfsson, Erik and Andrew McAfee. 2014. *The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Machines.* New York, NY: WW Norton & Co.
 
