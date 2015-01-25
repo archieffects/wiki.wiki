@@ -1,5 +1,7 @@
 ### [Bibliography](https://github.com/archieffects/wiki/wiki/Bibliography)
 *  [Architecture History](https://github.com/archieffects/wiki/wiki/Bibliography#architecture-history)
-*  [Darkness]()
+*  [Darkness](https://github.com/archieffects/wiki/wiki/Bibliography#darkness)
 *  [Digital-Physical Interfaces](https://github.com/archieffects/wiki/wiki/Bibliography#digital-physical-interfaces)
 *  [Digital Economies](https://github.com/archieffects/wiki/wiki/Bibliography#digital-economies)
+*  [Internet of Things](https://github.com/archieffects/wiki/wiki/Bibliography#internet-of-things)
+*  [Philosophy](https://github.com/archieffects/wiki/wiki/Bibliography#philosophy)
