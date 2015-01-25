@@ -15,7 +15,7 @@ Tafuri, Manfredo. 1987. *Sphere and the Labyrinth: Avant-Gardes and Architecture
 
 Easterling, Keller. 2014. *Extrastatecraft: The Power of Infrastructure Space*. Brooklyn, NY: Verso.
 
-Koolhaas, Rem. 2014. [“My thoughts on the smart city.”](https://ec.europa.eu/commission_2010-2014/kroes/en/content/my-thoughts-smart-city-rem-koolhaas) *European Commission* November 3.
+Koolhaas, Rem. 2014. [“My thoughts on the smart city.”](https://ec.europa.eu/commission_2010-2014/kroes/en/content/my-thoughts-smart-city-rem-koolhaas) *European Commission.* November 3.
 
 
 ### Digital Economies
