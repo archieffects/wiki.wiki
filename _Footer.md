@@ -1,1 +1,1 @@
-Back to [Bibliography]()
+Back to [Bibliography](https://github.com/archieffects/wiki/wiki/Bibliography)
