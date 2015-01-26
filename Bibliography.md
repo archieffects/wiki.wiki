@@ -2,6 +2,8 @@
 
 Lynn, Greg, Ed. 2013. *Archaeology of the Digital.* Montreal: Canadian Center for Architecture and Sternberg Press.
 
+Martin, Reinhold. 2010. *Utopia's Ghost: Architecture and Postmodernism, Again.* Minneapolis, MN: University of Minnesota Press.
+
 Tafuri, Manfredo. 1980. *Theories and History of Architecture*. Translated by Giorgio Verrecchia. London.
 
 Tafuri, Manfredo. 1976. *Architecture and Utopia: Design and Capitalist Development*. Translated by Barbara Luigia La Penta. Cambridge, MA: MIT Press.
@@ -36,4 +38,5 @@ Heppelmann, James E. and Michael E. Porter. 2014. ["How Smart, Connected Product
 
 ### Philosophy
 
+Latour, Bruno. 2013. *[An Inquiry into Modes of Existence: An Anthropology of the Moderns.](http://www.modesofexistence.org/)* Translated by Catherine Porter. Cambridge, MA: Harvard University Press.
 Wark, Mackenzie. 2014. ["#Accelerate in Reverse."](http://www.publicseminar.org/2014/10/accelerate-in-reverse/#.VMAi0i7F9sA) *Public Seminar Commons.* October 2.
